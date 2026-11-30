@@ -1,0 +1,29 @@
+/* Shared component styles (loading, errors, meters, drawer, console shell). */
+.cp-spinner {
+  width: 16px; height: 16px; border-radius: 9999px;
+  border: 2px solid currentColor; border-right-color: transparent;
+  display: inline-block; animation: cp-spin 0.7s linear infinite;
+}
+@keyframes cp-spin { to { transform: rotate(360deg); } }
+
+.cp-skeleton {
+  background: linear-gradient(90deg, #EFEDF0 25%, #E4E2E5 37%, #EFEDF0 63%);
+  background-size: 400% 100%; animation: cp-shimmer 1.4s ease infinite; border-radius: 8px;
+}
+@keyframes cp-shimmer { 0% { background-position: 100% 50%; } 100% { background-position: 0 50%; } }
+
+.cp-meter { height: 8px; background: #E4E2E5; border-radius: 9999px; overflow: hidden; }
+.cp-meter > span { display: block; height: 100%; border-radius: 9999px; transition: width 220ms cubic-bezier(0.2, 0, 0, 1); }
+
+/* Console shell: sidebar is static on lg+, an off-canvas drawer below */
+.cp-sidebar { width: 16rem; }
+@media (max-width: 1023px) {
+  .cp-sidebar { position: fixed; inset: 0 auto 0 0; z-index: 40; transform: translateX(-100%); transition: transform 220ms cubic-bezier(0.2, 0, 0, 1); }
+  .cp-sidebar[data-open='true'] { transform: translateX(0); }
+}
+.cp-scrim { position: fixed; inset: 0; background: rgba(0, 14, 39, 0.5); z-index: 30; }
+
+/* Right-hand detail drawer */
+.cp-drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(560px, 100vw); z-index: 50; overflow-y: auto; }
+
+.cp-table th, .cp-table td { text-align: left; }

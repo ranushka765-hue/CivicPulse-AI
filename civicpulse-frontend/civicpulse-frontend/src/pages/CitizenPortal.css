@@ -1,0 +1,11 @@
+/* Citizen Portal specific styles */
+.cp-upload { border: 1px dashed #75777F; }
+.cp-upload-preview { width: 100%; height: 7rem; object-fit: cover; }
+@media (min-width: 640px) { .cp-upload-preview { width: 10rem; } }
+.cp-upload-empty {
+  width: 100%; height: 7rem; display: flex; align-items: center; justify-content: center;
+  background: #EFEDF0; border: 1px solid #C5C6CF; border-radius: 8px; color: #75777F;
+}
+@media (min-width: 640px) { .cp-upload-empty { width: 10rem; } }
+.cp-field-error { color: #BA1A1A; }
+.cp-input-error { border-color: #BA1A1A !important; }
