@@ -1,0 +1,86 @@
+{
+  "data_note": "Measured on SYNTHETIC template-generated data; optimistic. Stress set is small (n=17).",
+  "n_train": 1200,
+  "n_test": 300,
+  "test_accuracy": 1.0,
+  "per_class": {
+    "Water Supply": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0
+    },
+    "Road & Potholes": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0
+    },
+    "Drainage & Waterlogging": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0
+    },
+    "Street Lighting": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0
+    },
+    "Waste Management": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0
+    }
+  },
+  "macro_f1": 1.0,
+  "confusion_matrix_labels": [
+    "Water Supply",
+    "Road & Potholes",
+    "Drainage & Waterlogging",
+    "Street Lighting",
+    "Waste Management"
+  ],
+  "confusion_matrix": [
+    [
+      48,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      55,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      65,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      74,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      58
+    ]
+  ],
+  "stress_set_accuracy": 0.9411764705882353,
+  "stress_set_errors": [
+    {
+      "text": "The street has a big hole that damaged my car tyre",
+      "true": "Road & Potholes",
+      "pred": "Street Lighting"
+    }
+  ]
+}

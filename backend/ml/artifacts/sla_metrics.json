@@ -1,0 +1,44 @@
+{
+  "data_note": "Labels come from a SYNTHETIC generator; not evidence of real-world performance.",
+  "n_train": 410,
+  "n_test": 103,
+  "positive_rate_train": 0.4609756097560976,
+  "positive_rate_test": 0.4563106796116505,
+  "roc_auc_test": 0.7184650455927052,
+  "cv_roc_auc_mean": 0.7674082216187481,
+  "cv_roc_auc_std": 0.0501699188111597,
+  "precision": 0.6458333333333334,
+  "recall": 0.6595744680851063,
+  "f1": 0.6526315789473685,
+  "confusion_matrix [[TN,FP],[FN,TP]]": [
+    [
+      39,
+      17
+    ],
+    [
+      16,
+      31
+    ]
+  ],
+  "baseline_rule_days_open_gt_sla": {
+    "precision": 1.0,
+    "recall": 0.2553191489361702,
+    "f1": 0.4067796610169492
+  },
+  "feature_importance": {
+    "days_open": 0.3629,
+    "assignment_delay_days": 0.1802,
+    "department_backlog": 0.1408,
+    "priority_num": 0.1112,
+    "sla_days": 0.087,
+    "cat_Road & Potholes": 0.0579,
+    "cat_Waste Management": 0.0235,
+    "cat_Drainage & Waterlogging": 0.0175,
+    "cat_Street Lighting": 0.0163,
+    "cat_Water Supply": 0.0027
+  },
+  "risk_bands": {
+    "low_below": 0.35,
+    "high_from": 0.65
+  }
+}
